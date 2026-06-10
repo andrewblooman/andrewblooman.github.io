@@ -186,7 +186,7 @@ section { padding: var(--section-y) 0; }
 }
 .hero-logo {
   display: block;
-  height: 44px;
+  height: 38px;
   width: auto;
   margin-bottom: 22px;
 }
@@ -208,10 +208,6 @@ section { padding: var(--section-y) 0; }
   margin-bottom: 28px;
 }
 .hero-role {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 10px;
   margin-top: 18px;
   padding: 16px 0 0;
   border-top: 1px solid var(--line);
@@ -222,19 +218,11 @@ section { padding: var(--section-y) 0; }
   letter-spacing: -0.005em;
 }
 .hero-role .role-line { color: var(--ink); }
-.hero-role .role-at {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--muted);
-  font-style: normal;
-  align-self: center;
-}
 .hero-role .role-co {
   color: var(--accent-deep);
-  font-style: italic;
+  text-decoration: none;
 }
+.hero-role .role-co:hover { text-decoration: underline; }
 .hero-bio { font-size: 1.1rem; color: var(--ink-soft); max-width: 52ch; }
 
 .hero-cta { display: flex; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
