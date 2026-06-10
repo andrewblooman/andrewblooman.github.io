@@ -184,6 +184,12 @@ section { padding: var(--section-y) 0; }
 .hero-meta span::before {
   content: "◆"; color: var(--accent); margin-right: 8px; font-size: 0.6rem;
 }
+.hero-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+  margin-bottom: 22px;
+}
 .hero h1 {
   font-size: clamp(2.8rem, 6.5vw, 5.2rem);
   letter-spacing: -0.025em;
